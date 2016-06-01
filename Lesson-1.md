@@ -34,6 +34,11 @@ Here, we'll use the `dynamodb-doc` npm module, so, let's add it as a dependency:
   "dynamodb-doc": "^1.0.0"
 }
 ```
+And then install this modules locally:
+```
+$ npm install --save dynamodb
+$ npm install --save dynamodb-doc
+```
 
 As you can see in the [dynamodb-doc documentation](https://www.npmjs.com/package/dynamodb-doc#dynamodb-document-sdk)
 
