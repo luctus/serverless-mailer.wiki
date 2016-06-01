@@ -126,3 +126,6 @@ Don't forget to add DynamoDB permissions to the new role in the AWS IAM console,
 }
 ```
 Too much information to the final user? Let's wait for the Lesson 2.
+
+## Related commits
+https://github.com/luctus/serverless-mailer/commit/e308aa206cc90b6793cb3a231c7b10ccb265c0e4
