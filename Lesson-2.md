@@ -72,7 +72,7 @@ Now, we can call this API simply with this params:
 {
     "firstName": "Gustavo",
     "lastName": "Garcia",
-    "email": "gustavo@archdaily.com"
+    "email": "gustavo@example.com"
 }
 ```
 Related Commit: https://github.com/luctus/serverless-mailer/commit/fd06e7afb50087cb32a8bd2668c3bf3c97975478
