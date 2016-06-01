@@ -91,9 +91,9 @@ It means that, we will need to send this data in the endpoint:
     "payload": {
         "TableName": "mailer-contacts",
         "Item": {
-            "firstName": "Luis",
-            "lastName": "Mancilla",
-            "email": "luis@archdaily.com"
+            "firstName": "Gustavo",
+            "lastName": "Garcia",
+            "email": "gustavo@example.com"
         }
     }
 }
