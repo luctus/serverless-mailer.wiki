@@ -37,7 +37,7 @@ We already know that every function in serverless has it's own `s-function.json`
 ...
 ```
 
-Did you note that `$${apiRequestContactCreateTemplate}` line?. Let's create this file now:
+Did you note that `$${apiRequestContactCreateTemplate}` line?. This is going to be our first *template*, and these templates are defined in a file called ```s-templates.json```:
 
 ```js
 /* FILE: mailer/contacts/s-templates.json */
