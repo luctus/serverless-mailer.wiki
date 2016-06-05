@@ -116,3 +116,8 @@ module.exports.handler = function(event, context, cb) {
   }
 };
 ```
+If the `getItem` method does not return an error, then we'll call the `succeed` method with the `response.Item` value.
+
+Note that I decided to remove the `tableName` key in my templates, and hardcode it in the `handler.js` file (we can refactor it later).
+
+Related Commit: https://github.com/luctus/serverless-mailer/commit/fcc26907a8c553b8f2998c532681799dc88a2e67
