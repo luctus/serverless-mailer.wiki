@@ -121,3 +121,15 @@ If the `getItem` method does not return an error, then we'll call the `succeed` 
 Note that I decided to remove the `tableName` key in my templates, and hardcode it in the `handler.js` file (we can refactor it later).
 
 Related Commit: https://github.com/luctus/serverless-mailer/commit/fcc26907a8c553b8f2998c532681799dc88a2e67
+
+##The Update endpoint
+
+It's basically the same that I did for the first endpoint, because DynamoDB will replace the content of an item already exists.
+
+Related Commit: https://github.com/luctus/serverless-mailer/commit/9e3d31506e6bce45b16e4597bee8d3c43063c77a
+
+##The Delete endpoint
+
+It's basically the same that I did for the second endpoint (the *Read* endpoint), but it calls the `deleteItem` method.
+
+Related Commit: https://github.com/luctus/serverless-mailer/commit/c6e893df9a8e7f984bece80ba35933246b66c1c4
